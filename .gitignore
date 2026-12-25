@@ -1,0 +1,6 @@
+# Licensed or regenerated data stays out of git
+*census*
+*cencus*
+clinvar_dbnsfp.csv
+variant_summary.txt.gz
+.ipynb_checkpoints/
